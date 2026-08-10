@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://ikuznetsov.com">
-    <img alt="Ivan Kuznetsov — building practical tools for developers and AI agents" width="100%" src="./assets/hero.svg" />
+    <img alt="Ivan Kuznetsov — Product Manager building AI workflows and open-source products" width="100%" src="./assets/hero.svg" />
   </a>
 </p>
 
@@ -58,7 +58,7 @@
 
 ### `/* about */`
 
-I’m Ivan, a London-based developer building small, useful systems at the intersection of developer tools, Ruby, and autonomous coding agents. I care about software that reduces coordination overhead and makes ambitious work feel tractable.
+I’m Ivan, a London-based Product Manager building AI-enabled products and open-source workflows. I turn messy problems into clear product direction, practical systems, and tools that reduce coordination overhead for people working with coding agents.
 
 <p>
   <a href="https://ikuznetsov.com"><img alt="Website" src="https://img.shields.io/badge/ikuznetsov.com-111827?style=flat-square&logo=safari&logoColor=white" /></a>

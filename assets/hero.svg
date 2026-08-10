@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Ivan Kuznetsov — developer tools and AI agent infrastructure</title>
-  <desc id="desc">A dark terminal-inspired banner introducing Ivan Kuznetsov and his work.</desc>
+  <title id="title">Ivan Kuznetsov — Product Manager building AI workflows and open-source products</title>
+  <desc id="desc">A dark terminal-inspired banner introducing Product Manager Ivan Kuznetsov and his work.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#08111f"/>
@@ -24,10 +24,10 @@
   <circle cx="91" cy="65" r="6" fill="#fbbf24"/>
   <circle cx="112" cy="65" r="6" fill="#34d399"/>
   <text x="600" y="71" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">ivan@workbench ~ / shipping useful systems</text>
-  <text x="90" y="135" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">$ whoami</text>
+  <text x="90" y="135" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">$ product --whoami</text>
   <text x="90" y="201" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="48" font-weight="700" letter-spacing="-1">Ivan Kuznetsov</text>
-  <text x="90" y="244" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19">developer tools · AI agent infrastructure · Ruby</text>
-  <text x="90" y="286" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">building workflows that turn intent into shipped software_</text>
+  <text x="90" y="244" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19">Product Manager · AI workflows · open source</text>
+  <text x="90" y="286" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">turning messy problems into products people can use_</text>
   <path d="M975 123l62 36v72l-62 36-62-36v-72z" fill="none" stroke="#38bdf8" stroke-width="2" opacity=".75"/>
   <path d="M975 148l40 23v47l-40 23-40-23v-47z" fill="#38bdf8" fill-opacity=".08" stroke="#34d399" stroke-width="2"/>
   <circle cx="975" cy="194" r="8" fill="#fbbf24"/>
@@ -37,4 +37,3 @@
   <circle cx="1015" cy="218" r="5" fill="#34d399"/>
   <path d="M943 175l24 14m16 0l24-14m-64 39l24-14m16 0l24 14" stroke="#64748b" stroke-width="2"/>
 </svg>
-
