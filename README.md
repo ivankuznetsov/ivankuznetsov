@@ -4,42 +4,57 @@
   </a>
 </p>
 
-### `/* currently building */`
+### `/* flagship */`
 
-<table>
-<tr><td><code>01</code></td><td><b><a href="https://github.com/ivankuznetsov/hive">hive</a></b></td><td>agent workflows</td><td>Open-source engine that orchestrates Claude, Codex, and Pi through folder-as-agent pipelines—from rough ideas to merge-ready PRs.</td></tr>
-<tr><td><code>02</code></td><td><b><a href="https://github.com/ivankuznetsov/screenote">screenote</a></b></td><td>visual feedback</td><td>Annotate screenshots, discuss UI issues in context, and close the feedback loop with humans or coding agents.</td></tr>
-<tr><td><code>03</code></td><td><b><a href="https://github.com/ivankuznetsov/badgerpeek">badgerpeek</a></b></td><td>observability</td><td>Read-only Honeybadger CLI and agent skill for Codex, Claude Code, Pi, and OpenClaw.</td></tr>
+<table width="100%">
+<tr>
+<td width="72%" valign="top">
+<h2><a href="https://github.com/ivankuznetsov/hive">hive</a></h2>
+<p>An open-source agent workflow engine and meta-harness. Hive orchestrates Claude, Codex, and Pi through folder-as-agent pipelines, turning a rough idea into a reviewed, merge-ready pull request.</p>
+<p><a href="https://github.com/ivankuznetsov/hive"><b>Explore the project →</b></a></p>
+</td>
+<td width="28%" align="center" valign="middle">
+<code>PLAN</code><br />↓<br /><code>BUILD</code><br />↓<br /><code>REVIEW</code><br />↓<br /><code>SHIP</code>
+</td>
+</tr>
 </table>
 
-### `/* open-source toolkit */`
+### `/* core open source */`
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ivankuznetsov/agent-cli-runtime">agent-cli-runtime</a></h3>
-<p>Provider-neutral Ruby runtime and CLI for integrating Claude Code, Codex, Pi, and Grok.</p>
-<sub><code>RUBY</code> · <code>CLI</code> · <code>AI AGENTS</code></sub>
+<h3><a href="https://github.com/ivankuznetsov/agent-plugins">agent-plugins</a></h3>
+<p>The plugin collection I use across Claude Code, Codex, Pi, and OpenClaw—writing, SEO, visual feedback, project memory, and code review.</p>
+<sub><code>PLUGIN MARKETPLACE</code> · <code>MULTI-AGENT</code></sub>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ivankuznetsov/rails_simple_auth">rails_simple_auth</a></h3>
-<p>Simple, secure authentication for modern Rails applications.</p>
-<sub><code>RUBY</code> · <code>RAILS 8</code> · <code>SECURITY</code></sub>
+<h3><a href="https://github.com/ivankuznetsov/llm-wiki">llm-wiki</a></h3>
+<p>Installable skills that bootstrap, maintain, and query LLM-readable project wikis across agents and machines.</p>
+<sub><code>PROJECT MEMORY</code> · <code>CLAUDE</code> · <code>CODEX</code> · <code>PI</code></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ivankuznetsov/llm-wiki">llm-wiki</a></h3>
-<p>Practical tooling for turning knowledge into something language models can use.</p>
-<sub><code>SHELL</code> · <code>LLM</code> · <code>KNOWLEDGE</code></sub>
+<h3><a href="https://github.com/ivankuznetsov/screenote">screenote</a></h3>
+<p>Recently open-sourced visual feedback for teams and coding agents—annotate screenshots and resolve UI issues in context.</p>
+<sub><code>RUBY</code> · <code>VISUAL FEEDBACK</code> · <code>SELF-HOSTED</code></sub>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ivankuznetsov/claude-seo">claude-seo</a></h3>
-<p>An agentic SEO skill for research, content creation, and optimization with Claude Code.</p>
-<sub><code>RUBY</code> · <code>SEO</code> · <code>AGENTS</code></sub>
+<h3><a href="https://github.com/ivankuznetsov/rails_simple_auth">rails_simple_auth</a></h3>
+<p>Simple, secure authentication for Rails 8 applications.</p>
+<sub><code>RUBY</code> · <code>RAILS 8</code> · <code>SECURITY</code></sub>
 </td>
 </tr>
 </table>
+
+### `/* more tools */`
+
+<p>
+  <a href="https://github.com/ivankuznetsov/badgerpeek"><code>badgerpeek</code></a> — Honeybadger for coding agents ·
+  <a href="https://github.com/ivankuznetsov/agent-cli-runtime"><code>agent-cli-runtime</code></a> — provider-neutral agent CLI runtime ·
+  <a href="https://github.com/ivankuznetsov/xbookmark"><code>xbookmark</code></a> — local, enriched X bookmark wiki
+</p>
 
 ### `/* about */`
 
