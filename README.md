@@ -4,7 +4,7 @@
   </a>
 </p>
 
-### `/* flagship */`
+## Flagship
 
 <table width="100%">
 <tr>
@@ -19,7 +19,7 @@
 </tr>
 </table>
 
-### `/* core open source */`
+## Core open source
 
 <table width="100%">
 <tr>
@@ -48,7 +48,7 @@
 </tr>
 </table>
 
-### `/* more tools */`
+## More tools
 
 <p>
   <a href="https://github.com/ivankuznetsov/badgerpeek"><code>badgerpeek</code></a> — Honeybadger for coding agents ·
@@ -56,7 +56,7 @@
   <a href="https://github.com/ivankuznetsov/xbookmark"><code>xbookmark</code></a> — local, enriched X bookmark wiki
 </p>
 
-### `/* about */`
+## About
 
 I’m Ivan, a London-based Product Manager building AI-enabled products and open-source workflows. I turn messy problems into clear product direction, practical systems, and tools that reduce coordination overhead for people working with coding agents.
 
